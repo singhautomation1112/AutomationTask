@@ -148,4 +148,4 @@ class VoiceCommandAgent:
 
 if __name__ == "__main__":
     agent = VoiceCommandAgent()
-    agent.run()
+    
